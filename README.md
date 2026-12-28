@@ -1,4 +1,4 @@
-## Delivery pipeline
+## Hi, I'm Sharadhi 👋
 
 <p align="center">
   <img src="https://www.gitskins.com/api/section/hero?username=sharadhi-s&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F288082780%3Fu%3D82e2803b3a903c0e36ea8393a3f395319649bbe8%26v%3D4" alt="sharadhi-s hero visual" />
@@ -6,7 +6,7 @@
 
 **Sharadhi S** · Frontend or full-stack engineer
 
-## Operating principles
+## About Me
 
 <pre><code>ROLE        = Frontend or full-stack engineer
 LOCATION    = India
@@ -15,13 +15,13 @@ COMMUNITY   = 0 followers</code></pre>
 
 Student • Exploring Computer Science
 
-## Uptime in motion
+## GitHub Activity
 
 <p align="center">
   <img src="https://www.gitskins.com/api/section/heatmap?username=sharadhi-s&theme=github-dark" alt="sharadhi-s contribution activity" />
 </p>
 
-## Service signals
+## GitHub Stats
 
 <p align="center">
   <img src="https://www.gitskins.com/api/section/stats?username=sharadhi-s&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F288082780%3Fu%3D82e2803b3a903c0e36ea8393a3f395319649bbe8%26v%3D4" alt="sharadhi-s stats visual" />
@@ -29,13 +29,13 @@ Student • Exploring Computer Science
 
 <p><code>215 contributions</code> · <code>2 day streak</code></p>
 
-## Infrastructure shipped
+## Featured Projects
 
 - **[sharadhi-s](https://github.com/Sharadhi-S/sharadhi-s)** — Featured public work · ⭐ 0
 - **[Margin](https://github.com/Sharadhi-S/Margin)** — Featured public work · ⭐ 0
 - **[smart-study-planner](https://github.com/Sharadhi-S/smart-study-planner)** — Featured public work · ⭐ 0
 
-## Platform toolkit
+## Tech Stack
 
 <p><code>sharadhi-s@github:~$ toolbox --list</code></p>
 
@@ -43,7 +43,7 @@ Student • Exploring Computer Science
   <img src="https://www.gitskins.com/api/section/stack?username=sharadhi-s&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F288082780%3Fu%3D82e2803b3a903c0e36ea8393a3f395319649bbe8%26v%3D4" alt="sharadhi-s stack visual" />
 </p>
 
-## Keep it moving
+## Connect
 
 <p align="center">
   <img src="https://www.gitskins.com/api/section/social?username=sharadhi-s&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F288082780%3Fu%3D82e2803b3a903c0e36ea8393a3f395319649bbe8%26v%3D4" alt="sharadhi-s social visual" />
