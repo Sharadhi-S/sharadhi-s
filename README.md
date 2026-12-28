@@ -4,7 +4,7 @@
   <img src="https://www.gitskins.com/api/section/hero?username=sharadhi-s&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F288082780%3Fu%3D82e2803b3a903c0e36ea8393a3f395319649bbe8%26v%3D4" alt="sharadhi-s hero visual" />
 </p>
 
-**Sharadhi S** · Frontend or full-stack engineer
+**Sharadhi S** · Student
 
 ## About Me
 
