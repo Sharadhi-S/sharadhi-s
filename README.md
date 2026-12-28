@@ -1,27 +1,54 @@
-<p>
-  <a href="https://github.com/sharadhi-s">
-    <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-hero?username=sharadhi-s&amp;skin=blueprint-cad&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F288082780%3Fu%3D82e2803b3a903c0e36ea8393a3f395319649bbe8%26v%3D4&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-hero?username=sharadhi-s&amp;skin=blueprint-cad&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F288082780%3Fu%3D82e2803b3a903c0e36ea8393a3f395319649bbe8%26v%3D4&amp;mode=light" alt="sharadhi-s — Architectural Blueprint CAD" width="100%"></picture>
-  </a>
+## Delivery pipeline
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/hero?username=sharadhi-s&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F288082780%3Fu%3D82e2803b3a903c0e36ea8393a3f395319649bbe8%26v%3D4" alt="sharadhi-s hero visual" />
 </p>
 
-<p>
-  <a href="https://github.com/sharadhi-s"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-link?username=sharadhi-s&amp;skin=blueprint-cad&amp;k=github&amp;i=0&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-link?username=sharadhi-s&amp;skin=blueprint-cad&amp;k=github&amp;i=0&amp;mode=light" alt="@sharadhi-s" height="32"></picture></a>
-  <a href="https://github.com/Sharadhi-S/smart-study-planner"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-link?username=sharadhi-s&amp;skin=blueprint-cad&amp;k=flagship&amp;i=1&amp;r=smart-study-planner&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-link?username=sharadhi-s&amp;skin=blueprint-cad&amp;k=flagship&amp;i=1&amp;r=smart-study-planner&amp;mode=light" alt="smart-study-planner" height="32"></picture></a>
-  <a href="https://github.com/sharadhi-s?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-link?username=sharadhi-s&amp;skin=blueprint-cad&amp;k=repos&amp;i=2&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-link?username=sharadhi-s&amp;skin=blueprint-cad&amp;k=repos&amp;i=2&amp;mode=light" alt="Repositories" height="32"></picture></a>
+**Sharadhi S** · Frontend or full-stack engineer
+
+## Operating principles
+
+<pre><code>ROLE        = Frontend or full-stack engineer
+LOCATION    = India
+PUBLIC_REPOS = 3
+COMMUNITY   = 0 followers</code></pre>
+
+Student • Exploring Computer Science
+
+## Uptime in motion
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/heatmap?username=sharadhi-s&theme=github-dark" alt="sharadhi-s contribution activity" />
 </p>
 
-<p>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-head?username=sharadhi-s&amp;skin=blueprint-cad&amp;n=1&amp;c=1&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-head?username=sharadhi-s&amp;skin=blueprint-cad&amp;n=1&amp;c=1&amp;mode=light" alt="Selected Repositories" width="100%"></picture>
+## Service signals
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stats?username=sharadhi-s&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F288082780%3Fu%3D82e2803b3a903c0e36ea8393a3f395319649bbe8%26v%3D4" alt="sharadhi-s stats visual" />
 </p>
 
-<p>
-  <a href="https://github.com/Sharadhi-S/smart-study-planner"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=sharadhi-s&amp;skin=blueprint-cad&amp;i=0&amp;r=smart-study-planner&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=sharadhi-s&amp;skin=blueprint-cad&amp;i=0&amp;r=smart-study-planner&amp;mode=light" alt="smart-study-planner" width="49%"></picture></a>
+<p><code>215 contributions</code> · <code>2 day streak</code></p>
+
+## Infrastructure shipped
+
+- **[sharadhi-s](https://github.com/Sharadhi-S/sharadhi-s)** — Featured public work · ⭐ 0
+- **[Margin](https://github.com/Sharadhi-S/Margin)** — Featured public work · ⭐ 0
+- **[smart-study-planner](https://github.com/Sharadhi-S/smart-study-planner)** — Featured public work · ⭐ 0
+
+## Platform toolkit
+
+<p><code>sharadhi-s@github:~$ toolbox --list</code></p>
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stack?username=sharadhi-s&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F288082780%3Fu%3D82e2803b3a903c0e36ea8393a3f395319649bbe8%26v%3D4" alt="sharadhi-s stack visual" />
 </p>
 
-<p>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-head?username=sharadhi-s&amp;skin=blueprint-cad&amp;n=2&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-head?username=sharadhi-s&amp;skin=blueprint-cad&amp;n=2&amp;mode=light" alt="Contribution Activity" width="100%"></picture>
+## Keep it moving
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/social?username=sharadhi-s&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F288082780%3Fu%3D82e2803b3a903c0e36ea8393a3f395319649bbe8%26v%3D4" alt="sharadhi-s social visual" />
 </p>
 
-<p>
-  <a href="https://github.com/sharadhi-s"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-activity?username=sharadhi-s&amp;skin=blueprint-cad&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-activity?username=sharadhi-s&amp;skin=blueprint-cad&amp;mode=light" alt="sharadhi-s's contribution space shooter" width="100%"></picture></a>
-</p>
+<a href="https://github.com/sharadhi-s">GitHub</a>
+
+<p align="center"><sub>Sharadhi S</sub></p>
