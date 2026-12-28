@@ -8,7 +8,7 @@
 
 ## About Me
 
-<pre><code>ROLE        = Frontend or full-stack engineer
+<pre><code>ROLE        = Student
 LOCATION    = India
 PUBLIC_REPOS = 3
 COMMUNITY   = 0 followers</code></pre>
